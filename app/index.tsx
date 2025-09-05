@@ -1,12 +1,12 @@
-import { Text, View,TextInput } from "react-native";
+import { Text, View, TextInput, Image } from "react-native";
+import ImageExample from "../Image/ImageExample";
 
-export default function Index() {
+const App = function () {
   return (
     <View>
-   
-      <Text>Rohan Sinha</Text>
-      <TextInput placeholder="Enter your name" />
-      
+      <ImageExample />
     </View>
   );
 }
+
+export default App;
